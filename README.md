@@ -1,4 +1,4 @@
-﻿# 8020 â€” Vendas, Gestao e Estrategia Comercial
+# 8020 â€” Vendas, Gestao e Estrategia Comercial
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,7 +6,7 @@
 </div>
 
 
-Curso completo no formato INEMA.CLUB.
+Curso completo no formato ARCKHÉ AI.
 
 ---
 

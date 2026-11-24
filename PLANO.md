@@ -1,13 +1,13 @@
-# Plano do Curso — Projeto 8020: Vendas, Gestao e Estrategia Comercial
+# Plano do Curso â€” Projeto 8020: Vendas, Gestao e Estrategia Comercial
 
 ## Visao Geral
 
-Curso completo no formato INEMA.CLUB com 8 trilhas, 51 modulos, cobrindo vendas, gestao comercial, diagnostico de equipe e estrategia por nivel de consciencia do consumidor.
+Curso completo no formato ARCKHÉ AI com 8 trilhas, 51 modulos, cobrindo vendas, gestao comercial, diagnostico de equipe e estrategia por nivel de consciencia do consumidor.
 
 O curso trabalha 3 eixos:
-- **Eixo 1 — O vendedor (quem vende):** perfis diferentes precisam de trilhas diferentes
-- **Eixo 2 — O cliente (para quem vende):** os 5 niveis de consciencia, trabalhados simultaneamente
-- **Eixo 3 — O gestor (quem coordena):** diagnostica vendedor, entende cliente, cruza os dois
+- **Eixo 1 â€” O vendedor (quem vende):** perfis diferentes precisam de trilhas diferentes
+- **Eixo 2 â€” O cliente (para quem vende):** os 5 niveis de consciencia, trabalhados simultaneamente
+- **Eixo 3 â€” O gestor (quem coordena):** diagnostica vendedor, entende cliente, cruza os dois
 
 ---
 
@@ -26,7 +26,7 @@ O curso trabalha 3 eixos:
 
 ---
 
-## TRILHA 1 — Fundamentos de Vendas (emerald)
+## TRILHA 1 â€” Fundamentos de Vendas (emerald)
 
 Base conceitual para qualquer perfil.
 
@@ -43,7 +43,7 @@ Base conceitual para qualquer perfil.
 
 ---
 
-## TRILHA 2 — Metodo Pratico de Vendas (blue)
+## TRILHA 2 â€” Metodo Pratico de Vendas (blue)
 
 Script, roteiro e execucao para qualquer pessoa.
 
@@ -59,7 +59,7 @@ Script, roteiro e execucao para qualquer pessoa.
 
 ---
 
-## TRILHA 3 — Diagnostico Comercial (purple)
+## TRILHA 3 â€” Diagnostico Comercial (purple)
 
 Trilha de gestao: identificar perfis e definir trilhas.
 
@@ -74,7 +74,7 @@ Trilha de gestao: identificar perfis e definir trilhas.
 
 ---
 
-## TRILHA 4 — Gestao de Equipe Comercial (amber)
+## TRILHA 4 â€” Gestao de Equipe Comercial (amber)
 
 Trilha de gestao: coordenar perfis diferentes.
 
@@ -90,7 +90,7 @@ Trilha de gestao: coordenar perfis diferentes.
 
 ---
 
-## TRILHA 5 — Estrategia por Nivel de Consciencia (rose)
+## TRILHA 5 â€” Estrategia por Nivel de Consciencia (rose)
 
 Trilha de gestao: plano de conteudo e abordagem para cada nivel do consumidor.
 
@@ -106,7 +106,7 @@ Trilha de gestao: plano de conteudo e abordagem para cada nivel do consumidor.
 
 ---
 
-## TRILHA 6 — Plano Estrategico de Treinamento (cyan)
+## TRILHA 6 â€” Plano Estrategico de Treinamento (cyan)
 
 Trilha de gestao: montar e executar o plano de capacitacao.
 
@@ -121,7 +121,7 @@ Trilha de gestao: montar e executar o plano de capacitacao.
 
 ---
 
-## TRILHA 7 — Avaliacao e Ferramentas (orange)
+## TRILHA 7 â€” Avaliacao e Ferramentas (orange)
 
 Ferramentas praticas, templates e checklists.
 
@@ -136,7 +136,7 @@ Ferramentas praticas, templates e checklists.
 
 ---
 
-## TRILHA 8 — Referencias e Pensamento Avancado (indigo)
+## TRILHA 8 â€” Referencias e Pensamento Avancado (indigo)
 
 Para quem quer ir alem.
 
@@ -153,43 +153,43 @@ Para quem quer ir alem.
 
 ```
 8020/
-├── index.html                    (Landing page principal)
-├── PLANO.md                      (Este documento)
-├── TODO.md                       (Controle de implementacao)
-├── README.md
-└── curso/
-    ├── trilha1/                  (Fundamentos de Vendas)
-    │   ├── index.html
-    │   ├── modulo-1-1.html
-    │   ├── ... ate modulo-1-8.html
-    ├── trilha2/                  (Metodo Pratico)
-    │   ├── index.html
-    │   ├── modulo-2-1.html
-    │   ├── ... ate modulo-2-7.html
-    ├── trilha3/                  (Diagnostico Comercial)
-    │   ├── index.html
-    │   ├── modulo-3-1.html
-    │   ├── ... ate modulo-3-6.html
-    ├── trilha4/                  (Gestao de Equipe)
-    │   ├── index.html
-    │   ├── modulo-4-1.html
-    │   ├── ... ate modulo-4-7.html
-    ├── trilha5/                  (Estrategia por Consciencia)
-    │   ├── index.html
-    │   ├── modulo-5-1.html
-    │   ├── ... ate modulo-5-7.html
-    ├── trilha6/                  (Plano de Treinamento)
-    │   ├── index.html
-    │   ├── modulo-6-1.html
-    │   ├── ... ate modulo-6-6.html
-    ├── trilha7/                  (Avaliacao e Ferramentas)
-    │   ├── index.html
-    │   ├── modulo-7-1.html
-    │   ├── ... ate modulo-7-6.html
-    └── trilha8/                  (Referencias e Avancado)
-        ├── index.html
-        ├── modulo-8-1.html
-        ├── ... ate modulo-8-4.html
+â”œâ”€â”€ index.html                    (Landing page principal)
+â”œâ”€â”€ PLANO.md                      (Este documento)
+â”œâ”€â”€ TODO.md                       (Controle de implementacao)
+â”œâ”€â”€ README.md
+â””â”€â”€ curso/
+    â”œâ”€â”€ trilha1/                  (Fundamentos de Vendas)
+    â”‚   â”œâ”€â”€ index.html
+    â”‚   â”œâ”€â”€ modulo-1-1.html
+    â”‚   â”œâ”€â”€ ... ate modulo-1-8.html
+    â”œâ”€â”€ trilha2/                  (Metodo Pratico)
+    â”‚   â”œâ”€â”€ index.html
+    â”‚   â”œâ”€â”€ modulo-2-1.html
+    â”‚   â”œâ”€â”€ ... ate modulo-2-7.html
+    â”œâ”€â”€ trilha3/                  (Diagnostico Comercial)
+    â”‚   â”œâ”€â”€ index.html
+    â”‚   â”œâ”€â”€ modulo-3-1.html
+    â”‚   â”œâ”€â”€ ... ate modulo-3-6.html
+    â”œâ”€â”€ trilha4/                  (Gestao de Equipe)
+    â”‚   â”œâ”€â”€ index.html
+    â”‚   â”œâ”€â”€ modulo-4-1.html
+    â”‚   â”œâ”€â”€ ... ate modulo-4-7.html
+    â”œâ”€â”€ trilha5/                  (Estrategia por Consciencia)
+    â”‚   â”œâ”€â”€ index.html
+    â”‚   â”œâ”€â”€ modulo-5-1.html
+    â”‚   â”œâ”€â”€ ... ate modulo-5-7.html
+    â”œâ”€â”€ trilha6/                  (Plano de Treinamento)
+    â”‚   â”œâ”€â”€ index.html
+    â”‚   â”œâ”€â”€ modulo-6-1.html
+    â”‚   â”œâ”€â”€ ... ate modulo-6-6.html
+    â”œâ”€â”€ trilha7/                  (Avaliacao e Ferramentas)
+    â”‚   â”œâ”€â”€ index.html
+    â”‚   â”œâ”€â”€ modulo-7-1.html
+    â”‚   â”œâ”€â”€ ... ate modulo-7-6.html
+    â””â”€â”€ trilha8/                  (Referencias e Avancado)
+        â”œâ”€â”€ index.html
+        â”œâ”€â”€ modulo-8-1.html
+        â”œâ”€â”€ ... ate modulo-8-4.html
 ```
 
 Total: 1 landing page + 8 index de trilha + 51 paginas de modulo = **60 arquivos HTML**
