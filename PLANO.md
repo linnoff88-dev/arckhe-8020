@@ -152,7 +152,7 @@ Para quem quer ir alem.
 ## Estrutura de Arquivos
 
 ```
-8020/
+arckhe-8020/
 â”œâ”€â”€ index.html                    (Landing page principal)
 â”œâ”€â”€ PLANO.md                      (Este documento)
 â”œâ”€â”€ TODO.md                       (Controle de implementacao)

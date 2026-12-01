@@ -1,16 +1,5 @@
-# 8020 â€” Vendas, Gestao e Estrategia Comercial
+[![arckhe-8020 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-8020/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
-
+# 8020 — Vendas, Gestao e Estrategia Comercial
 
 Curso completo no formato ARCKHÉ AI.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
